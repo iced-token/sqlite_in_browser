@@ -1,0 +1,65 @@
+/* ===== Global Table Styling ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Table Header */
+thead {
+  background-color: #f4f6f8;
+}
+
+thead th {
+  text-align: left;
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+/* Table Body */
+tbody td {
+  padding: 0.75rem 1rem;
+  color: #444;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Zebra Striping */
+tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+/* Hover Effect */
+tbody tr:hover {
+  background-color: #f0f7ff;
+}
+
+/* Remove last border */
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Optional: Numeric alignment */
+td[data-align="right"],
+th[data-align="right"] {
+  text-align: right;
+}
+
+/* Responsive Safety */
+@media (max-width: 768px) {
+  table {
+    font-size: 0.9rem;
+  }
+
+  thead th,
+  tbody td {
+    padding: 0.6rem 0.75rem;
+  }
+}
