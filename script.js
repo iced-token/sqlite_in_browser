@@ -4,7 +4,7 @@ window.onbeforeunload = function (event) {
 };
 
 config = {
-    locateFile: filename => `/sqlite/${filename}`
+    locateFile: filename => `./sqlite/${filename}`
 }
 let db;
 initSqlJs(config).then(function (SQL) {
